@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto y Reservas | Pizzeria Élite</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<header>
+    <div class="container">
+        <nav>
+            <a href="index.html" class="brand">
+                 <img src="../img/Elite LOGO.avif" alt="Pizzeria Élite BCN">
+            </a>
+            
+            <div class="nav-menu">
+                
+                <ul class="nav-links-list">
+                    <li><a href="carta.html">La Carta</a></li>
+                    <li><a href="menus.html">Menús Especiales</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+
+                <div class="nav-mobile-footer">
+                    <div class="separator-line"></div>
+                    
+                    <a href="contacto.html" class="btn-mobile-reserva">
+                        Reservar Mesa
+                    </a>
+
+                    <div class="mobile-info">
+                        <a href="tel:934103307" class="mobile-phone">934 103 307</a>
+                        <a href="https://instagram.com/elitepizzaa" target="_blank" class="mobile-insta">
+                            <i class="fab fa-instagram"></i> @elitepizzaa
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+<div class="lang-selector">
+    <a href="../contacto.html">CA</a>
+    <span class="sep">|</span>
+    <a href="contacto.html" class="active">ES</a>
+</div>
+            <div class="nav-cta">
+                <a href="contacto.html" class="btn-reserva">Reservar Mesa</a>
+            </div>
+
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </div>
+</header>
+
+    <section class="page-hero" style="background-image: linear-gradient(rgb(0, 0, 0), rgba(0, 0, 0, 0));">
+        <div class="container" data-aos="fade-in">
+            <h1>EXPERIENCIA ÉLITE</h1>
+            <h2>Reservas <span>&</span> Contacto</h2>
+        </div>
+    </section>
+
+        
+<section class="contact-layout container">
+    <div class="contact-form-col" data-aos="fade-up">
+        <p class="form-intro">Reservas para grupos o peticiones especiales, por favor rellena el formulario. Te confirmaremos la disponibilidad al momento.</p>
+        
+        <div id="form-success" style="display: none; padding: 40px 20px; border: 1px solid var(--gold); background: rgba(224, 192, 151, 0.05); text-align: center; border-radius: 4px; margin-bottom: 30px;" data-aos="fade-in">
+            <h4 style="color: var(--gold); font-family: 'Playfair Display', serif; font-size: 1.8rem; margin-bottom: 10px;">Solicitud enviada correctamente</h4>
+            <p style="color: var(--text-muted); font-size: 1rem; line-height: 1.6;">Gracias por confiar en Élite. <br> Revisaremos tu petición y nos pondremos en contacto contigo muy pronto.</p>
+        </div>
+
+        <form class="clean-form" id="reserva-form">
+            <div class="form-row">
+                <div class="input-wrap">
+                    <label>NOMBRE COMPLETO</label>
+                    <input type="text" name="name" required>
+                </div>
+                <div class="input-wrap">
+                    <label>TELÉFONO</label>
+                    <input type="tel" name="phone" required>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="input-wrap">
+                    <label>FECHA</label>
+                    <input type="date" name="date" required>
+                </div>
+                <div class="input-wrap">
+                    <label>COMENSALES</label>
+                    <input type="number" name="guests" min="1" required>
+                </div>
+            </div>
+
+            <div class="input-wrap">
+                <label>MENSAJE (OPCIONAL)</label>
+                <textarea name="message" rows="2"></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">SOLICITAR MESA</button>
+        </form>
+    </div>
+
+    <div class="contact-info-col" data-aos="fade-up" data-aos-delay="100">
+        <div class="info-block">
+            <i class="fas fa-map-pin icon-minimal"></i>
+            <div class="block-text">
+                <h5>UBICACIÓN</h5>
+                <p>Av. de Sarrià, 15<br>08029 Barcelona</p>
+                <a href="https://goo.gl/maps/tu_enlace_aqui" target="_blank" class="text-link">Ver en el mapa</a>
+            </div>
+        </div>
+
+        <div class="info-block">
+            <i class="fas fa-phone icon-minimal"></i>
+            <div class="block-text">
+                <h5>RESERVA DIRECTA</h5>
+                <p><a href="tel:934103307">934 103 307</a></p>
+                <p><a href="tel:682844035">682 844 035</a></p>
+            </div>
+        </div>
+
+<div class="info-block">
+            <i class="far fa-clock icon-minimal"></i>
+            <div class="block-text">
+                    <p>Martes a Jueves</p>
+                    <p class="highlight-time">13:00 – 16:00 | 20:00 – 23:00</p>
+                    <br><p>Viernes a Sábado</p>
+                    <p class="highlight-time">13:00 – 16:00 | 20:00 – 01:00</p>
+                    <br><p>Domingo</p>
+                    <p class="highlight-time">13:00 – 16:30</p>
+            </div>
+        </div>
+
+        <div class="info-block">
+            <i class="far fa-envelope icon-minimal"></i>
+            <div class="block-text">
+                <h5>CORREO</h5>
+                <p>elitebarcelona1@gmail.com</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="map-container" data-aos="fade-in">
+    <iframe 
+        src="https://maps.google.com/maps?q=Elite%20I%20Pizzeria%20Barcelona&t=&z=16&ie=UTF8&iwloc=&output=embed" 
+        width="100%" 
+        height="100%" 
+        style="border:0;" 
+        allowfullscreen="" 
+        loading="lazy" 
+        referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+</div>
+
+<footer class="main-footer">
+        <div class="container footer-grid">
+            
+            <div class="footer-col">
+                <p>Tradición, masa madre y producto fresco. Tu pizzería de confianza en Sarrià desde 1967.</p>
+                <div class="social-links">
+                    <a href="https://instagram.com/elitepizzaa" target="_blank"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Navegación</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="carta.html">La Carta</a></li>
+                    <li><a href="menus.html">Menús de Grupo</a></li>
+                    <li><a href="contacto.html">Reservas</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <ul class="footer-links">
+                    <li><a href="legal.html#aviso">Aviso Legal</a></li>
+                    <li><a href="legal.html#privacidad">Política de Privacidad</a></li>
+                    <li><a href="legal.html#cookies">Política de Cookies</a></li>
+                    <li><a href="legal.html#alergenos">Alérgenos</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Encuéntranos</h4>
+                <ul class="contact-list">
+                    <li><i class="fas fa-map-marker-alt"></i> Av. de Sarrià, 15, BCN</li>
+                    <li><i class="fas fa-phone"></i> <a href="tel:934103307">934 103 307</a></li>
+                    <li><i class="fas fa-envelope"></i> elitebarcelona1@gmail.com</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <p>© 2026 Pizzeria Élite. Todos los derechos reservados.</p>
+                <p class="designer-credit">Diseño Web por <a href="https://alujastudio.com/">AlujaStudio</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="cookie-banner" class="cookie-banner">
+        <p>Utilizamos cookies propias y de terceros para mejorar tu experiencia. Si continúas navegando, aceptas su uso.</p>
+        <div class="cookie-btns">
+            <button id="accept-cookies" class="btn-cookie-accept">Aceptar</button>
+            <a href="legal.html#cookies" class="cookie-link">Más info</a>
+        </div>
+    </div>
+
+    <a href="https://api.whatsapp.com/send?phone=34682844035" class="whatsapp-btn" target="_blank" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+    <script type="text/javascript">
+       (function(){
+          emailjs.init("h87DI2IDNbOizf4J4"); 
+       })();
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.29/bundled/lenis.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
